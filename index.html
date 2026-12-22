@@ -30,7 +30,14 @@
     .btn-teal { background: var(--teal); color: #fff; }
     .btn-teal:hover { background: var(--teal-d); }
     .btn-soft { background: var(--paper); color: var(--teal); }
-    .cities { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 26px; display: grid; gap: 14px; }
+    .cities { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+    .cities-photo { aspect-ratio: 16 / 10; background: #dfeae7; }
+    .cities-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .cities-body { padding: 20px; display: grid; gap: 12px; }
+    .mobile-bar { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,0.96); backdrop-filter: blur(12px); border-top: 1px solid var(--line); }
+    .mobile-bar .btn { min-height: 44px; width: 100%; font-size: 0.88rem; }
+    @media (max-width: 860px) { .nav-links { display: none; } .hero { padding: 34px 0 42px; } .hero-grid, .grid, .calc { grid-template-columns: 1fr; gap: 20px; } section { padding: 44px 0; } .mobile-bar { display: grid; } body { padding-bottom: 72px; } }
+    @media (max-width: 520px) { .actions { flex-direction: column; } .actions .btn { width: 100%; } }
     .cities h3 { font-size: 1.05rem; }
     .tags { display: flex; flex-wrap: wrap; gap: 8px; }
     .tags span { padding: 6px 12px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); font-size: 0.86rem; font-weight: 600; }
@@ -74,11 +81,14 @@
           </div>
         </div>
         <div class="cities">
-          <h3>Работаем круглосуточно 24/7</h3>
-          <div class="tags">
-            <span>Рыбинск</span><span>Ярославль</span><span>Тутаев</span><span>Углич</span><span>Ростов</span><span>Переславль</span>
+          <div class="cities-photo"><img src="assets/hero.jpg" alt="Чистая светлая гостиная после уборки — MARGOSHA" /></div>
+          <div class="cities-body">
+            <h3>Работаем круглосуточно 24/7</h3>
+            <div class="tags">
+              <span>Рыбинск</span><span>Ярославль</span><span>Тутаев</span><span>Углич</span><span>Ростов</span><span>Переславль</span>
+            </div>
+            <p style="font-size:0.88rem; color:var(--muted);">Точную стоимость считаем заранее — можно просто прислать фото или видео помещения в Telegram или ВК.</p>
           </div>
-          <p style="font-size:0.9rem; color:var(--muted);">Точную стоимость считаем заранее — можно просто прислать фото или видео помещения в Telegram или ВК.</p>
         </div>
       </div>
     </div>
@@ -131,7 +141,11 @@
       </div>
     </section>
   </main>
-  <footer><div class="wrap"><span>MARGOSHA — клининговая компания, 24/7</span><span>Рыбинск и Ярославская область</span></div></footer>
+  <footer><div class="wrap"><span>MARGOSHA — клининговая компания, 24/7</span><span>Рыбинск и область. Иллюстративное фото на демо — при запуске заменим на ваши.</span></div></footer>
+  <div class="mobile-bar">
+    <a class="btn btn-soft" href="tel:+79611562490">Позвонить</a>
+    <a class="btn btn-teal" href="https://t.me/margoshaclining" target="_blank" rel="noopener">Telegram</a>
+  </div>
   <script>
     document.getElementById('btn').addEventListener('click', async () => {
       const srv = document.getElementById('srv').value;
