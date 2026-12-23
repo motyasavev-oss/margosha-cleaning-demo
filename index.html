@@ -55,7 +55,19 @@
     footer { padding: 28px 0; color: var(--muted); font-size: 0.86rem; }
     footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
     @media (max-width: 860px) { .nav-links { display: none; } .hero-grid, .grid, .calc { grid-template-columns: 1fr; } }
+  
+  :is(a,button,summary):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 6px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
   </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%231b3b44%27/%3E%3Ctext x=%2750%25%27 y=%2754%25%27 font-family=%27system-ui,sans-serif%27 font-size=%2736%27 font-weight=%27700%27 fill=%27%23ffffff%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="canonical" href="https://motyasavev-oss.github.io/margosha-cleaning-demo/">
+  <meta property="og:title" content="MARGOSHA — Клининг 24/7 и химчистка в Рыбинске и Ярославской области">
+  <meta property="og:description" content="Клининговая компания MARGOSHA работает круглосуточно 24/7 по Рыбинску, Ярославлю, Тутаеву, Угличу и Ростову. Генеральная уборка, после ремонта, мойка окон, химчистка мебели и озонирование.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://motyasavev-oss.github.io/margosha-cleaning-demo/">
+  <meta property="og:image" content="https://motyasavev-oss.github.io/margosha-cleaning-demo/assets/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "MARGOSHA", "url": "https://motyasavev-oss.github.io/margosha-cleaning-demo/", "telephone": "+7 (961) 156-24-90", "address": {"@type": "PostalAddress", "streetAddress": "Выезд: Рыбинск, Ярославль, Тутаев, Углич, Ростов", "addressLocality": "Рыбинск", "addressCountry": "RU"}, "description": "Клининг 24/7, уборка после ремонта, химчистка, озонирование"}</script>
 </head>
 <body>
   <header>
@@ -81,7 +93,7 @@
           </div>
         </div>
         <div class="cities">
-          <div class="cities-photo"><img src="assets/hero.jpg" alt="Чистая светлая гостиная после уборки — MARGOSHA" /></div>
+          <div class="cities-photo"><picture><source srcset="assets/hero.webp" type="image/webp"><img src="assets/hero.jpg" alt="Чистая светлая гостиная после уборки — MARGOSHA"  width="1280" height="720" decoding="async"></picture></div>
           <div class="cities-body">
             <h3>Работаем круглосуточно 24/7</h3>
             <div class="tags">
